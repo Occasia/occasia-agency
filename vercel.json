@@ -60,6 +60,11 @@
       "source": "/croissance-et-operations.html",
       "destination": "/croissance-et-operations",
       "permanent": true
+    },
+    {
+      "source": "/ia-et-rentabilite.html",
+      "destination": "/ia-et-rentabilite",
+      "permanent": true
     }
   ]
 }

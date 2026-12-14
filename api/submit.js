@@ -15,6 +15,12 @@ const DINNER_CRM_TARGETS = {
         sourceLabel: 'Tooly - Croissance & Opérations (2027-01-21)',
         masterContactsDbId: process.env.TOOLY_MASTER_CONTACTS_DB_ID || '41fcd2c2-707d-8166-9296-ffd1f7ab8eb0',
         dinnerDbId: process.env.TOOLY_DINNER_DB_ID || '421cd2c2-707d-8181-81f8-db21d0541961'
+    },
+    neostrategy: {
+        dinnerName: 'NeoStrategy - Dîner exécutif IA & Rentabilité (3 mars 2027)',
+        sourceLabel: 'NeoStrategy - IA & Rentabilité (2027-03-03)',
+        masterContactsDbId: process.env.NEOSTRATEGY_MASTER_CONTACTS_DB_ID || '41fcd2c2-707d-8166-9296-ffd1f7ab8eb0',
+        dinnerDbId: process.env.NEOSTRATEGY_DINNER_DB_ID || '436cd2c2-707d-8167-a788-f91e832ec8a3'
     }
 };
 
